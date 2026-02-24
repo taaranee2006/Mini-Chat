@@ -1,0 +1,86 @@
+/* -------- GENERAL PAGE STYLE -------- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* -------- CENTERED CARD -------- */
+.container {
+    width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* -------- HEADINGS -------- */
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* -------- INPUT FIELDS -------- */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* -------- BUTTON -------- */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2c7be5;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #1a5fd1;
+}
+
+/* -------- CHAT BOX -------- */
+#chatBox {
+    height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background: #fafafa;
+    text-align: left;
+}
+
+/* -------- MESSAGE STYLE -------- */
+#chatBox p {
+    margin: 6px 0;
+    padding: 6px 8px;
+    background: #e9f1ff;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* -------- LINKS -------- */
+a {
+    display: block;
+    margin-top: 12px;
+    color: #2c7be5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
